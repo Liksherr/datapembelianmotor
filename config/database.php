@@ -3,7 +3,7 @@
 // Konfigurasi Database
 // ============================================
 $host = 'localhost';
-$dbname = 'data_pembelian_motor';
+$dbname = 'data_pengadaan_atk';
 $username = 'root';
 $password = '';
 
@@ -14,7 +14,7 @@ try {
 } catch (PDOException $e) {
     die('<div style="text-align:center;margin-top:100px;font-family:sans-serif;">
         <h2>⚠️ Koneksi Database Gagal</h2>
-        <p>Pastikan MySQL sudah berjalan dan database <b>data_pembelian_motor</b> sudah di-import.</p>
+        <p>Pastikan MySQL sudah berjalan dan database <b>data_pengadaan_atk</b> sudah di-import.</p>
         <p style="color:#dc3545;">' . $e->getMessage() . '</p>
     </div>');
 }

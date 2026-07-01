@@ -11,26 +11,23 @@ if (!$id) {
     exit;
 }
 
-// Ambil data untuk menghapus gambar
-$stmt = $conn->prepare("SELECT gambar FROM pembelian_motor WHERE id = ?");
+$stmt = $conn->prepare("SELECT gambar FROM pengadaan_atk WHERE id = ?");
 $stmt->execute([$id]);
-$motor = $stmt->fetch();
+$atk = $stmt->fetch();
 
-if (!$motor) {
+if (!$atk) {
     setFlash('danger', 'Data tidak ditemukan!');
     header('Location: data.php');
     exit;
 }
 
-// Hapus gambar dari folder uploads
-if ($motor['gambar'] && file_exists('uploads/' . $motor['gambar'])) {
-    unlink('uploads/' . $motor['gambar']);
+if ($atk['gambar'] && file_exists('uploads/' . $atk['gambar'])) {
+    unlink('uploads/' . $atk['gambar']);
 }
 
-// Hapus dari database
-$stmt = $conn->prepare("DELETE FROM pembelian_motor WHERE id = ?");
+$stmt = $conn->prepare("DELETE FROM pengadaan_atk WHERE id = ?");
 $stmt->execute([$id]);
 
-setFlash('success', 'Data pembelian motor berhasil dihapus!');
+setFlash('success', 'Data pengadaan ATK berhasil dihapus!');
 header('Location: data.php');
 exit;

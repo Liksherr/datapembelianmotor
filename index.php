@@ -40,8 +40,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Sistem Data Pembelian Motor - Login">
-    <title>Login - Data Pembelian Motor</title>
+    <meta name="description" content="Sistem Data Pengadaan ATK - Login">
+    <title>Login - Data Pengadaan ATK</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
     <link href="assets/css/style.css" rel="stylesheet">
@@ -51,9 +51,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <div class="login-page">
         <div class="login-card">
             <div class="logo-icon">
-                🏍️
+                📦
             </div>
-            <h2>Data Pembelian Motor</h2>
+            <h2>Data Pengadaan ATK</h2>
             <p class="subtitle">Silakan login untuk mengakses sistem</p>
 
             <?php if ($error): ?>
@@ -86,7 +86,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 </button>
             </form>
 
-            <div class="mt-4 text-center" style="color: #475569; font-size: 0.8rem;">
+            <div class="mt-4 text-center" style="color: #3853a3; font-size: 0.8rem;">
                 <p class="mb-1">Default Login:</p>
                 <p class="mb-0"><strong style="color:#94a3b8">admin</strong> / <strong style="color:#94a3b8">admin123</strong></p>
             </div>
